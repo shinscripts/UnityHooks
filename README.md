@@ -4,7 +4,7 @@
 
 UnityHooks is a lightweight wrapper for creating and sending Discord webhook messages from Unity projects. It lets you build rich Discord embeds without manually constructing JSON payloads or writing the HTTP request yourself.
 
-Whether you're reporting a new high score, sharing a gameplay event, or posting server status updates, UnityHooks gives you two ways to compose messages: **method chaining** or **directly setting embed properties**.
+Whether you're reporting a new high score, sharing a gameplay event, or posting server status updates, UnityHooks gives you two ways to compose messages: **builder pattern** or **directly setting embed properties**.
 
 [Project write-up and showcase](https://www.shahinmohseni.se/projects/UnityHooks)
 
@@ -51,7 +51,7 @@ https://discord.com/api/webhooks/WEBHOOK_ID/WEBHOOK_TOKEN
 
 ### 3. Send your first embed
 
-The following example uses the method-chaining API to send an embed with a title, color, and field. Place it inside an `async` C# method in your Unity project:
+The following example uses the builder design pattern to send an embed with a title, color, and field. Place it inside an `async` C# method in your Unity project:
 
 ```csharp
 using System;
@@ -79,7 +79,7 @@ Replace the example URL with the webhook URL for your Discord channel, stored se
 
 ## Usage examples
 
-### Option 1: Method chaining
+### Option 1: Builder Pattern
 
 Chain calls together when you want a concise and readable way to configure an embed:
 
